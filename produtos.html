@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Valentines Day – Produtos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --rose:  #C0394B;
+      --blush: #F5D5DA;
+      --petal: #FAF0F2;
+      --gold:  #C89B5A;
+      --ink:   #2A1A1E;
+      --muted: #8C6B72;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--petal); color: var(--ink); }
+
+    nav {
+      background: var(--rose);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 32px; height: 56px;
+    }
+    .nav-logo { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.4rem; color: #fff; }
+    .nav-logo span { color: var(--gold); }
+    .nav-links { display: flex; gap: 4px; list-style: none; }
+    .nav-links a {
+      color: #fff; text-decoration: none; font-size: 0.85rem; font-weight: 500;
+      padding: 6px 16px; border-radius: 100px; border: 2px solid transparent;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      background: rgba(255,255,255,0.18); border-color: rgba(255,255,255,0.4);
+    }
+
+    .produtos-wrap { padding: 48px 44px; }
+    .produtos-wrap h2 { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 2rem; margin-bottom: 32px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .card {
+      background: #fff; border-radius: 14px;
+      padding: 28px 20px; text-align: center;
+      border: 1.5px solid var(--blush);
+    }
+    .card .emoji { font-size: 2.8rem; margin-bottom: 12px; }
+    .card h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; margin-bottom: 6px; }
+    .card p { font-size: 0.85rem; color: var(--muted); margin-bottom: 16px; }
+    .card .preco { font-weight: 500; color: var(--rose); font-size: 1rem; }
+
+    footer { background: var(--ink); color: rgba(255,255,255,0.45); text-align: center; padding: 22px 24px; font-size: 0.8rem; line-height: 1.8; }
+    footer strong { color: #fff; }
+    .author { color: var(--gold); font-weight: 500; }
+
+    @media (max-width: 768px) {
+      .produtos-wrap { padding: 32px 20px; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Valentines <span> Day </span> 🌹</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Início</a></li>
+    <li><a href="produtos.html" class="active">Produtos</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+</nav>
+
+<div class="produtos-wrap">
+  <h2>Nossos Produtos</h2>
+  <div class="grid">
+
+    <div class="card">
+      <div class="emoji">🌹</div>
+      <h3>Buquê Clássico</h3>
+      <p>12 rosas vermelhas com folhagem e embalagem especial.</p>
+      <div class="preco">R$ 89,90</div>
+    </div>
+
+    <div class="card">
+      <div class="emoji">💐</div>
+      <h3>Arranjo Primavera</h3>
+      <p>Mix colorido de flores da estação em vaso de cerâmica.</p>
+      <div class="preco">R$ 129,90</div>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🌷</div>
+      <h3>Caixa de Tulipas</h3>
+      <p>10 tulipas importadas em caixa kraft personalizada.</p>
+      <div class="preco">R$ 149,90</div>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🌸</div>
+      <h3>Buquê Romântico</h3>
+      <p>Rosas e peônias com fita de cetim e cartão.</p>
+      <div class="preco">R$ 109,90</div>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🪴</div>
+      <h3>Suculentas</h3>
+      <p>Kit com 3 suculentas em vasos decorativos.</p>
+      <div class="preco">R$ 69,90</div>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🎁</div>
+      <h3>Cesta Presente</h3>
+      <p>Flores + chocolates + cartão personalizado.</p>
+      <div class="preco">R$ 189,90</div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <strong>Valentines Day</strong> · Todos os direitos reservados © 2025 · Feito com ♥<br/>
+  <span class="author">Aurelio Castellar-ucb</span>
+</footer>
+
+</body>
+</html>

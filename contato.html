@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Valentines Day – Contato</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --rose:  #C0394B;
+      --blush: #F5D5DA;
+      --petal: #FAF0F2;
+      --gold:  #C89B5A;
+      --ink:   #2A1A1E;
+      --muted: #8C6B72;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--petal); color: var(--ink); }
+
+    nav {
+      background: var(--rose);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 32px; height: 56px;
+    }
+    .nav-logo { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.4rem; color: #fff; }
+    .nav-logo span { color: var(--gold); }
+    .nav-links { display: flex; gap: 4px; list-style: none; }
+    .nav-links a {
+      color: #fff; text-decoration: none; font-size: 0.85rem; font-weight: 500;
+      padding: 6px 16px; border-radius: 100px; border: 2px solid transparent;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      background: rgba(255,255,255,0.18); border-color: rgba(255,255,255,0.4);
+    }
+
+    .contact-wrap { display: grid; grid-template-columns: 1fr 1fr; min-height: calc(100vh - 56px); }
+
+    .contact-left {
+      background: var(--rose); color: #fff;
+      padding: 56px 44px; display: flex; flex-direction: column; justify-content: center;
+    }
+    .contact-left h2 { font-family: 'Cormorant Garamond', serif; font-size: 2.4rem; font-style: italic; margin-bottom: 14px; }
+    .contact-left p { opacity: 0.88; line-height: 1.7; font-size: 0.92rem; margin-bottom: 36px; }
+    .contact-info { display: flex; flex-direction: column; gap: 20px; }
+    .contact-item { display: flex; align-items: center; gap: 14px; font-size: 0.9rem; }
+    .contact-icon {
+      width: 42px; height: 42px; background: rgba(255,255,255,0.18);
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-size: 1.2rem; flex-shrink: 0;
+    }
+    .contact-item strong { display: block; margin-bottom: 2px; }
+
+    .contact-right {
+      padding: 56px 44px; background: var(--petal);
+      display: flex; flex-direction: column; justify-content: center;
+    }
+    .contact-right h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.7rem; margin-bottom: 24px; }
+    .form-group { margin-bottom: 16px; }
+    .form-group label {
+      display: block; font-size: 0.75rem; font-weight: 500;
+      letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px;
+    }
+    .form-group input, .form-group textarea, .form-group select {
+      width: 100%; border: 1.5px solid var(--blush); background: #fff;
+      border-radius: 9px; padding: 10px 14px;
+      font-family: 'DM Sans', sans-serif; font-size: 0.88rem; color: var(--ink); outline: none;
+    }
+    .form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color: var(--rose); }
+    .form-group textarea { resize: vertical; min-height: 90px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .btn {
+      display: block; width: 100%; background: var(--rose); color: #fff;
+      padding: 12px 32px; border-radius: 100px; font-weight: 500;
+      font-size: 0.9rem; border: none; cursor: pointer; text-align: center;
+    }
+    .btn:hover { background: #a82d3e; }
+
+    footer { background: var(--ink); color: rgba(255,255,255,0.45); text-align: center; padding: 22px 24px; font-size: 0.8rem; line-height: 1.8; }
+    footer strong { color: #fff; }
+    .author { color: var(--gold); font-weight: 500; }
+
+    @media (max-width: 768px) {
+      .contact-wrap { grid-template-columns: 1fr; }
+      .contact-left, .contact-right { padding: 36px 24px; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Valentines <span>Day </span> 🌹</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Início</a></li>
+    <li><a href="produtos.html">Produtos</a></li>
+    <li><a href="contato.html" class="active">Contato</a></li>
+  </ul>
+</nav>
+
+<div class="contact-wrap">
+
+  <div class="contact-left">
+    <h2>Fale com a gente</h2>
+    <p>Estamos aqui para ajudar. Respondemos em até 2 horas nos dias úteis.</p>
+    <div class="contact-info">
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div><strong>Endereço</strong>Rua das Pitangueiras, 40 – Águas Claras<br/>Brasília – DF, 71900-000</div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div><strong>Telefone</strong>(61) 98121-7279</div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">✉️</div>
+        <div><strong>E-mail</strong>aurelio.castellar@a.ucb.br</div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">⏰</div>
+        <div><strong>Horário</strong>Seg – Sáb · 9h às 20h</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact-right">
+    <h3>Envie uma mensagem</h3>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Nome</label>
+        <input type="text" placeholder="Ex: Ana Souza"/>
+      </div>
+      <div class="form-group">
+        <label>E-mail</label>
+        <input type="email" placeholder="seu@email.com"/>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Assunto</label>
+      <select>
+        <option>Dúvida sobre produto</option>
+        <option>Status do pedido</option>
+        <option>Personalização de presente</option>
+        <option>Frete e entrega</option>
+        <option>Outro</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Mensagem</label>
+      <textarea placeholder="Escreva aqui…"></textarea>
+    </div>
+    <button class="btn">Enviar mensagem ♥</button>
+  </div>
+
+</div>
+
+<footer>
+  <strong>Amor em Flor</strong> · Todos os direitos reservados © 2025 · Feito com ♥<br/>
+  <span class="author">Aurelio Castellar-ucb</span>
+</footer>
+
+</body>
+</html>
